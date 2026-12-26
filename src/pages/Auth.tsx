@@ -13,9 +13,8 @@ const features = [
 ];
 
 const stats = [
-  { value: "10K+", label: "Active Users" },
-  { value: "98%", label: "Satisfaction" },
-  { value: "4.9★", label: "App Rating" },
+  { value: "4", label: "Core workspaces" },
+  { value: "1", label: "Connected dashboard" },
 ];
 
 export default function Auth() {
